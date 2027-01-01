@@ -1,5 +1,7 @@
 # salesforce-mcp-oauth-evals
 
+[![One-page overview](docs/one-pager.png)](docs/one-pager.png)
+
 A read-only Salesforce MCP server that authenticates with OAuth 2.0 PKCE, then enforces object allowlists, field allowlists, row limits, and PII masking before any tool result leaves the process.
 
 ![evals](./badges/eval-pass-rate.svg)
