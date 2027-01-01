@@ -153,7 +153,6 @@ Live today:
 Next:
 
 - Record a real-app walkthrough of the MCP server and demo
-- Refresh `docs/one-pager.html` and `docs/one-pager.png` so the graphic lists the hosted demo as live
 
 ## One-pager
 

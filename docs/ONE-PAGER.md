@@ -6,7 +6,7 @@ Built by Raghu Ramaraju · [github.com/saradhi0003](https://github.com/saradhi00
 
 Fictional data · personal project
 
-The graphic overview is in [one-pager.png](./one-pager.png) and [one-pager.html](./one-pager.html). Those files still list the hosted demo under Next. The demo is live at the link below.
+The graphic overview is in [one-pager.png](./one-pager.png) and [one-pager.html](./one-pager.html).
 
 ## What it is
 
@@ -57,4 +57,3 @@ The page shows the latest eval table and a sample redacted Contact query from sy
 **Next**
 
 - Real-app walkthrough recording
-- Refresh the one-page graphic so it lists the hosted demo as live
