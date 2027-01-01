@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salesforce MCP evals</title>
+    <meta
+      name="description"
+      content="Eval results and a sample redacted Salesforce MCP tool call from synthetic Northline Botanicals data."
+    />
+    <link rel="icon" href="./eval-pass-rate.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="eyebrow">Northline Botanicals · synthetic CRM</p>
+      <h1>Read-only Salesforce MCP evals</h1>
+      <p class="lede">
+        Tool-selection and safety cases run offline against a mocked Salesforce API.
+        Allowlists, row limits, and PII masking sit in front of every tool call.
+      </p>
+      <div class="hero-meta">
+        <img id="badge" src="./eval-pass-rate.svg" alt="Eval pass rate badge" />
+        <p id="score" class="score">Loading eval results…</p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>Eval results</h2>
+        <p class="section-copy">
+          Each case checks either which read-only tool a prompt should use, or that a
+          guardrail refuses or redacts the call.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Case</th>
+                <th>Suite</th>
+                <th>Result</th>
+                <th>Detail</th>
+              </tr>
+            </thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Sample redacted tool call</h2>
+        <p class="section-copy">
+          Synthetic Contact query after field allowlisting and PII masking. Emails use
+          <code>@example.test</code>. Phone values are masked tokens, not real numbers.
+        </p>
+        <pre id="sample-call" class="sample"></pre>
+      </section>
+    </main>
+
+    <footer>
+      <p>Fictional data only. No live Salesforce org is contacted by this page.</p>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>

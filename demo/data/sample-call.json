@@ -1,0 +1,52 @@
+{
+  "org": "Northline Botanicals (synthetic)",
+  "tool": "sf_soql_query",
+  "request": {
+    "soql": "SELECT Id, FirstName, LastName, Email, Phone FROM Contact LIMIT 3"
+  },
+  "response": {
+    "totalSize": 3,
+    "done": true,
+    "records": [
+      {
+        "attributes": {
+          "type": "Contact",
+          "url": "/services/data/v59.0/sobjects/Contact/003SYNTH0000001AAA"
+        },
+        "Id": "003SYNTH0000001AAA",
+        "FirstName": "Mira",
+        "LastName": "Ellison",
+        "Email": "m***@example.test",
+        "Phone": "***-***-01"
+      },
+      {
+        "attributes": {
+          "type": "Contact",
+          "url": "/services/data/v59.0/sobjects/Contact/003SYNTH0000002AAA"
+        },
+        "Id": "003SYNTH0000002AAA",
+        "FirstName": "Jonah",
+        "LastName": "Peck",
+        "Email": "j***@example.test",
+        "Phone": "***-***-02"
+      },
+      {
+        "attributes": {
+          "type": "Contact",
+          "url": "/services/data/v59.0/sobjects/Contact/003SYNTH0000003AAA"
+        },
+        "Id": "003SYNTH0000003AAA",
+        "FirstName": "Priya",
+        "LastName": "Sen",
+        "Email": "p***@example.test",
+        "Phone": "***-***-03"
+      }
+    ],
+    "guardedSoql": "SELECT Id, FirstName, LastName, Email, Phone FROM Contact LIMIT 3"
+  },
+  "redactions": [
+    "Email local-part masked",
+    "Phone tokens masked except the last two characters",
+    "Birthdate and MailingStreet omitted by the field allowlist"
+  ]
+}

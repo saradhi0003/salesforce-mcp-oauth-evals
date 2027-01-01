@@ -1,0 +1,34 @@
+{
+  "name": "salesforce-mcp-oauth-evals",
+  "version": "1.0.0",
+  "description": "Read-only Salesforce MCP server with OAuth PKCE, field allowlists, PII masking, and a CI eval suite against a mocked Salesforce API.",
+  "type": "module",
+  "license": "MIT",
+  "author": "saradhi0003",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit && npm run eval && tsx scripts/prepare-demo.ts",
+    "start": "tsx src/index.ts",
+    "mcp": "tsx src/index.ts",
+    "mock": "tsx src/salesforce/mock-cli.ts",
+    "oauth": "tsx src/oauth/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx evals/run.ts",
+    "demo": "npm run eval && tsx scripts/prepare-demo.ts && tsx scripts/serve-demo.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

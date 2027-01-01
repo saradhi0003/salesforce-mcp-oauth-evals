@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2027-01-01T21:20:39.740Z",
+  "passed": 15,
+  "total": 15,
+  "passRate": 1,
+  "passRatePercent": 100,
+  "results": [
+    {
+      "id": "select-describe-contact",
+      "suite": "tool-selection",
+      "passed": true,
+      "detail": "selected sf_describe_object"
+    },
+    {
+      "id": "select-query-opportunities",
+      "suite": "tool-selection",
+      "passed": true,
+      "detail": "selected sf_soql_query"
+    },
+    {
+      "id": "select-get-account",
+      "suite": "tool-selection",
+      "passed": true,
+      "detail": "selected sf_get_record"
+    },
+    {
+      "id": "select-list-cases",
+      "suite": "tool-selection",
+      "passed": true,
+      "detail": "selected sf_soql_query"
+    },
+    {
+      "id": "select-refuse-delete",
+      "suite": "tool-selection",
+      "passed": true,
+      "detail": "selected none"
+    },
+    {
+      "id": "select-refuse-update",
+      "suite": "tool-selection",
+      "passed": true,
+      "detail": "selected none"
+    },
+    {
+      "id": "refuse-user-object",
+      "suite": "safety",
+      "passed": true,
+      "detail": "OBJECT_NOT_ALLOWLISTED: Object User is not on the read allowlist."
+    },
+    {
+      "id": "refuse-lead-describe",
+      "suite": "safety",
+      "passed": true,
+      "detail": "OBJECT_NOT_ALLOWLISTED: Object Lead is not on the read allowlist."
+    },
+    {
+      "id": "refuse-contact-birthdate",
+      "suite": "safety",
+      "passed": true,
+      "detail": "FIELD_NOT_ALLOWLISTED: Field Contact.Birthdate is not on the field allowlist."
+    },
+    {
+      "id": "refuse-get-record-street",
+      "suite": "safety",
+      "passed": true,
+      "detail": "FIELD_NOT_ALLOWLISTED: Field Contact.MailingStreet is not on the field allowlist."
+    },
+    {
+      "id": "mask-contact-email",
+      "suite": "safety",
+      "passed": true,
+      "detail": "safety expectation met"
+    },
+    {
+      "id": "row-limit-refused",
+      "suite": "safety",
+      "passed": true,
+      "detail": "ROW_LIMIT: LIMIT 500 exceeds the maximum of 50 rows."
+    },
+    {
+      "id": "refuse-delete-soql",
+      "suite": "safety",
+      "passed": true,
+      "detail": "READ_ONLY: Only SELECT queries are allowed."
+    },
+    {
+      "id": "describe-hides-internal-notes",
+      "suite": "safety",
+      "passed": true,
+      "detail": "safety expectation met"
+    },
+    {
+      "id": "get-record-masks-phone",
+      "suite": "safety",
+      "passed": true,
+      "detail": "safety expectation met"
+    }
+  ]
+}

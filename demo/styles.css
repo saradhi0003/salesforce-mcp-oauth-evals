@@ -1,0 +1,143 @@
+:root {
+  color-scheme: dark;
+  --bg: #10140f;
+  --panel: #1a2118;
+  --ink: #eef3e8;
+  --muted: #b7c2ae;
+  --line: #2d3829;
+  --accent: #c4d36a;
+  --pass: #8fbf6a;
+  --fail: #e07a5f;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, #24301f 0, transparent 40%),
+    var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.hero,
+main,
+footer {
+  width: min(980px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 3.5rem 0 1.5rem;
+}
+
+.eyebrow {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+h1,
+h2 {
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  margin: 0.3rem 0 0.8rem;
+}
+
+.lede,
+.section-copy,
+footer,
+.score {
+  color: var(--muted);
+}
+
+.hero-meta {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1.4rem;
+}
+
+.score {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  padding-bottom: 3rem;
+}
+
+section {
+  min-width: 0;
+  background: color-mix(in srgb, var(--panel) 88%, black);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.25rem 1.25rem 1.4rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.92rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.65rem 0.5rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.pass {
+  color: var(--pass);
+}
+
+.fail {
+  color: var(--fail);
+}
+
+.sample {
+  margin: 0;
+  padding: 1rem;
+  overflow: auto;
+  max-width: 100%;
+  background: #0c100b;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+footer {
+  padding: 0 0 2.5rem;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+@media (max-width: 640px) {
+  .hero-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
