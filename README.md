@@ -7,7 +7,7 @@ A read-only Salesforce MCP server that authenticates with OAuth 2.0 PKCE, then e
 ![evals](./badges/eval-pass-rate.svg)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
-**Live demo:** _added after deploy_
+**Live demo:** https://northline-evals.apps.grok.bot
 
 ## Problem
 
@@ -81,7 +81,7 @@ The Vitest suite proves:
 
 ## Demo
 
-The static page in `demo/` shows the latest eval table and a sample redacted `sf_soql_query` against synthetic Contact rows.
+The static page in `demo/` shows the latest eval table and a sample redacted `sf_soql_query` against synthetic Contact rows. Live: https://northline-evals.apps.grok.bot
 
 ## Salesforce Hosted MCP comparison
 
