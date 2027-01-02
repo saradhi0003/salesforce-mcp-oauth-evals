@@ -154,10 +154,6 @@ Live today:
 - Offline mock mode, Vitest suite, and CI eval badge
 - Static hosted demo of eval results and a sample redacted tool call
 
-Next:
-
-- Record a real-app walkthrough of the MCP server and demo
-
 ## One-pager
 
 - Markdown: [docs/ONE-PAGER.md](./docs/ONE-PAGER.md)
