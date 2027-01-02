@@ -53,7 +53,4 @@ The page shows the latest eval table and a sample redacted Contact query from sy
 - Server with tests and evals
 - Offline mock mode
 - Hosted demo of eval results and a sample redacted tool call
-
-**Next**
-
 - Real-app walkthrough recording

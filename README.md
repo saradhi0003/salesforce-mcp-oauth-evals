@@ -11,7 +11,11 @@ A read-only Salesforce MCP server that signs in with OAuth 2.0 PKCE, then applie
 
 The hosted page is a static eval report. It shows the latest tool-selection and safety results plus a sample redacted `sf_soql_query` against synthetic Northline Botanicals Contact rows. It does not call a live Salesforce org.
 
-<!-- walkthrough: pending real-app recording -->
+## Walkthrough
+
+[![Walkthrough poster](docs/demo/walkthrough-poster.png)](https://github.com/saradhi0003/salesforce-mcp-oauth-evals/blob/main/docs/demo/walkthrough.mp4)
+
+Recorded from the public demo (synthetic data). It shows the read-only eval results for tool selection and safety, including safety cases where objects and fields outside the allowlist are refused.
 
 ## The idea / problem
 
